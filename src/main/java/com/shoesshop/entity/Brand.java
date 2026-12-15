@@ -2,8 +2,11 @@
 package com.shoesshop.entity;
 
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
 import org.hibernate.annotations.Nationalized;
-
+@Getter
+@Setter
 @Entity
 @Table(name = "brands")
 public class Brand {
@@ -16,19 +19,4 @@ public class Brand {
     @Column(nullable = false, unique = true, length = 100)
     private String name;
 
-    public Long getId() {
-        return id;
-    }
-
-    public void setId(Long id) {
-        this.id = id;
-    }
-
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
 }
