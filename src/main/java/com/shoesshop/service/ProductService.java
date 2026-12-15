@@ -1,7 +1,7 @@
-package com.datsneaker.service;
+package com.shoesshop.service;
 
-import com.datsneaker.entity.Product;
-import com.datsneaker.repository.ProductRepository;
+import com.shoesshop.entity.Product;
+import com.shoesshop.repository.ProductRepository;
 import org.springframework.stereotype.Service;
 import java.util.List;
 

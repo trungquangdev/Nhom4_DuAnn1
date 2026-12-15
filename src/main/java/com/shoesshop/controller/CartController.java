@@ -1,6 +1,6 @@
-package com.datsneaker.controller;
+package com.shoesshop.controller;
 
-import com.datsneaker.service.ProductService;
+import com.shoesshop.service.ProductService;
 import jakarta.servlet.http.HttpSession;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

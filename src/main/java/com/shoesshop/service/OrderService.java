@@ -1,7 +1,7 @@
-package com.datsneaker.service;
+package com.shoesshop.service;
 
-import com.datsneaker.entity.*;
-import com.datsneaker.repository.*;
+import com.shoesshop.entity.*;
+import com.shoesshop.repository.*;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import java.math.BigDecimal;

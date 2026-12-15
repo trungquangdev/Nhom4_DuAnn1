@@ -1,6 +1,6 @@
-package com.datsneaker.repository;
+package com.shoesshop.repository;
 
-import com.datsneaker.entity.OrderItem;
+import com.shoesshop.entity.OrderItem;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface OrderItemRepository extends JpaRepository<OrderItem, Long> {

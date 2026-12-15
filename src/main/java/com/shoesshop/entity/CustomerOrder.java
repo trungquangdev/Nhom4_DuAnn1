@@ -1,4 +1,4 @@
-package com.datsneaker.entity;
+package com.shoesshop.entity;
 
 import jakarta.persistence.*;
 import java.math.BigDecimal;

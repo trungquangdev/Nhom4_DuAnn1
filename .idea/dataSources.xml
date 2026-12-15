@@ -1,22 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
-    <data-source source="LOCAL" name="Nhom4_DuAnn1@localhost" uuid="7ff14d84-3f30-4b81-a054-74b40702a2b2">
-      <driver-ref>sqlserver.ms</driver-ref>
-      <synchronize>true</synchronize>
-      <jdbc-driver>com.microsoft.sqlserver.jdbc.SQLServerDriver</jdbc-driver>
-      <jdbc-url>jdbc:sqlserver://localhost:1433;database=Nhom4_DuAnn1</jdbc-url>
-      <jdbc-additional-properties>
-        <property name="com.intellij.clouds.kubernetes.db.host.port" />
-        <property name="com.intellij.clouds.kubernetes.db.enabled" value="false" />
-        <property name="com.intellij.clouds.kubernetes.db.container.port" />
-      </jdbc-additional-properties>
-      <working-dir>$ProjectFileDir$</working-dir>
-      <driver-properties>
-        <property name="trustServerCertificate" value="true" />
-      </driver-properties>
-    </data-source>
-    <data-source source="LOCAL" name="Nhom4_DuAnn1@localhost [2]" uuid="3cfff6cf-9676-42ff-837b-909a75118ff1">
+    <data-source source="LOCAL" name="Nhom4_DuAnn1@localhost" uuid="92ae53a1-9451-4210-8258-2bf7b6f2c872">
       <driver-ref>sqlserver.ms</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>com.microsoft.sqlserver.jdbc.SQLServerDriver</jdbc-driver>

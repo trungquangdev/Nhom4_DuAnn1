@@ -1,7 +1,7 @@
-package com.datsneaker.controller;
+package com.shoesshop.controller;
 
-import com.datsneaker.entity.Account;
-import com.datsneaker.repository.AccountRepository;
+import com.shoesshop.entity.Account;
+import com.shoesshop.repository.AccountRepository;
 import jakarta.servlet.http.HttpSession;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Controller;

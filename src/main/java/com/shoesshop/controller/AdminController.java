@@ -1,9 +1,9 @@
-package com.datsneaker.controller;
+package com.shoesshop.controller;
 
-import com.datsneaker.entity.Account;
-import com.datsneaker.entity.Product;
-import com.datsneaker.repository.OrderRepository;
-import com.datsneaker.service.ProductService;
+import com.shoesshop.entity.Account;
+import com.shoesshop.entity.Product;
+import com.shoesshop.repository.OrderRepository;
+import com.shoesshop.service.ProductService;
 import jakarta.servlet.http.HttpSession;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

@@ -1,6 +1,6 @@
-package com.datsneaker.repository;
+package com.shoesshop.repository;
 
-import com.datsneaker.entity.Account;
+import com.shoesshop.entity.Account;
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 

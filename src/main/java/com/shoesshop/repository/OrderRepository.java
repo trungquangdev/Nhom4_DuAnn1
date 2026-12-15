@@ -1,6 +1,6 @@
-package com.datsneaker.repository;
+package com.shoesshop.repository;
 
-import com.datsneaker.entity.CustomerOrder;
+import com.shoesshop.entity.CustomerOrder;
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.List;
 
